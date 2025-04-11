@@ -1,0 +1,119 @@
+@media(prefers-color-scheme: light) {
+
+    :root {
+        --text_white: #ff0000;
+        --text_hover: #ED8E00;
+        --btn: #F18128;
+        --title: #F18128;
+        --font_com: 'Comfortaa';
+        --body_bg: #040D1F;
+        --font_mon: 'Montserrat';
+    }
+
+}
+
+@media(max-width:530px) {
+
+    .nav_list {
+        display: none;
+    }
+
+    .menu {
+        display: block;
+    }
+
+
+    .header_title {
+        font-size: 30px !important;
+    }
+
+    .header_btns {
+        display: flex;
+        flex-direction: column;
+        width: max-content;
+        gap: 20px;
+    }
+
+
+    .header_btn {
+        margin-left: 0;
+    }
+
+
+    .header_banner {
+        object-position: 80%;
+    }
+
+   
+
+
+}
+
+@media(max-width:1085px) {
+
+    .films_cards {
+        flex-wrap: wrap;
+        gap: 30px;
+        justify-content: center;
+        margin-top: 20px;
+    }
+
+
+    .card_wrap{
+        flex-wrap: wrap;
+        gap: 20px;
+        justify-content: center;
+    }
+
+    .series_grid{
+
+        grid-template-columns:repeat(2, 1fr) ;
+        grid-template-rows: repeat(4,1fr) ;
+
+    }
+
+    .series_card:nth-child(1){
+        grid-column: 2 span;
+        grid-row: 2 span;
+
+    }
+    .series_card:nth-child(2){
+        grid-row: 2 span;
+        grid-column: 1 span;
+    }
+    .series_card:nth-child(3){
+        grid-row: 2 span;
+    }
+    .series_card:nth-child(6){
+        grid-column: 2 span;
+    }
+    
+}
+
+@media(max-width:900px) {
+
+    .video_content {
+        background: linear-gradient(90deg, #DEF7FF, #F4FCFF 2%, #ffffff2f);
+        padding: 14px 80px;
+    }
+
+}
+
+
+@media(max-width:700px) {
+
+    .video_content {
+        background: none;
+        padding: 14px 80px;
+        P {
+            color: white;
+        }
+    }
+
+
+    .video_banner {
+        display: none;
+    }
+
+}
+
